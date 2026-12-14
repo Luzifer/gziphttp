@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Publish Docker image
-        uses: Luzifer/actions/docker-publish@207fd028b122b60f8218cbfff0cb7401d55f29a1 # develop
+        uses: Luzifer/actions/docker-publish@8bf84e064a902ac38ea74fb9148c1725e4583e9c # develop
         with:
           image_name: ghcr.io/luzifer/gziphttp
           registry_pass: ${{ secrets.GITHUB_TOKEN }}
